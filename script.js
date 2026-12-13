@@ -23,7 +23,7 @@ const characterPatterns = {
   blindMan: /(^|[^a-zñáéíóúü])ciego(?=$|[^a-zñáéíóúü])/g,
   cleric: /(^|[^a-zñáéíóúü])clérigo(?=$|[^a-zñáéíóúü])/g,
   archpriest: /(^|[^a-zñáéíóúü])arcipreste(?=$|[^a-zñáéíóúü])/g,
-  wife: /(^|[^a-zñáéíóúü])(?:mujer\s+de\s+lázaro|mi\s+mujer|tu\s+mujer)(?=$|[^a-zñáéíóúü])/g
+  wife: /(^|[^a-zñáéíóúü])mi\s+mujer(?=$|[^a-zñáéíóúü])/g
 };
 
 function countMatches(text, pattern) {
