@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="es">
   <head>
@@ -39,40 +40,48 @@
           </div>
         </div>
 
-        <div class="metric-grid" aria-live="polite" aria-atomic="true">
-          <article class="metric-card metric-featured">
-            <h3>Palabras</h3>
-            <output id="palabras">0</output>
-          </article>
-          <article class="metric-card">
-            <h3>Vocales</h3>
-            <output id="vocales">0</output>
-          </article>
-          <article class="metric-card">
-            <h3>Consonantes</h3>
-            <output id="consonantes">0</output>
-          </article>
-          <article class="metric-card">
-            <h3>Lázaro</h3>
-            <output id="lazaro">0</output>
-          </article>
-          <article class="metric-card">
-            <h3>ciego</h3>
-            <output id="ciego">0</output>
-          </article>
-          <article class="metric-card">
-            <h3>clérigo</h3>
-            <output id="clerigo">0</output>
-          </article>
-          <article class="metric-card">
-            <h3>arcipreste</h3>
-            <output id="arcipreste">0</output>
-          </article>
-          <article class="metric-card">
-            <h3>mujer de Lázaro</h3>
-            <output id="mujer-lazaro">0</output>
-          </article>
-        </div>
+        <table class="results-table" aria-live="polite">
+          <thead>
+            <tr>
+              <th scope="col">Elemento analizado</th>
+              <th scope="col">Recuento</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Palabras</th>
+              <td><output id="palabras">0</output></td>
+            </tr>
+            <tr>
+              <th scope="row">Vocales</th>
+              <td><output id="vocales">0</output></td>
+            </tr>
+            <tr>
+              <th scope="row">Consonantes</th>
+              <td><output id="consonantes">0</output></td>
+            </tr>
+            <tr>
+              <th scope="row">Lázaro</th>
+              <td><output id="lazaro">0</output></td>
+            </tr>
+            <tr>
+              <th scope="row">Ciego</th>
+              <td><output id="ciego">0</output></td>
+            </tr>
+            <tr>
+              <th scope="row">Clérigo</th>
+              <td><output id="clerigo">0</output></td>
+            </tr>
+            <tr>
+              <th scope="row">Arcipreste</th>
+              <td><output id="arcipreste">0</output></td>
+            </tr>
+            <tr>
+              <th scope="row">Mi mujer</th>
+              <td><output id="mujer-lazaro">0</output></td>
+            </tr>
+          </tbody>
+        </table>
       </section>
 
       <footer class="footer">«Yo por bien tengo que cosas tan señaladas…»</footer>
